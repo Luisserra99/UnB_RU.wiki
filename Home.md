@@ -1,1 +1,1 @@
-Welcome to the UnB_RU wiki!
+[Sprint - 1 - wiki](https://github.com/Luisserra99/UnB_RU/wiki/Sprint-%E2%80%90-1)
