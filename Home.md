@@ -27,4 +27,3 @@ Projeto da disciplina de Engenharia de Software · **Grupo 02**
 - [Repositório](https://github.com/Luisserra99/UnB_RU)
 - [Kanban](https://github.com/users/Luisserra99/projects/1)
 - [Protótipo no Figma](https://www.figma.com/design/Clozp7Rj1jOBz6l7LoT44t/UnB-RU---Engenharia-de-Software)
-- [Como rodar o projeto](Sprint-2#7-como-rodar)
