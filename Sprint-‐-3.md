@@ -1,5 +1,7 @@
 # UnB RU — Wiki (Sprint 3)
 
+> **PR final aberto:** [Grupo 02 - Sprint 3 — #63](https://github.com/neatzzy/UnB_RU/pull/63), de `Luisserra99:sprint-3` para `neatzzy/UnB_RU:main`, aguardando revisão no repositório da disciplina.
+
 > Planejamento e distribuição de tarefas da Sprint 3: **refatoração e documentação do código** (Capítulo 9 do ESaaS, Edição 1.2.1). Aqui ficam a divisão do trabalho, a ordem de execução e, ao final da sprint, a tabela de antes e depois da refatoração. A especificação está na [Sprint 1](Sprint-‐-1) e a implementação na [Home](Home) (Sprint 2).
 
 > **Consolidação em 25/11/2026:** os cinco escopos foram integrados à `sprint-3`. A seção [6.4](#64-verificação-consolidada-do-po--25112026) apresenta a verificação completa de C1–C4 e os entregáveis. Daniel autorizou a integração do fechamento e a abertura do PR final para a disciplina em **25/11/2026**.
@@ -745,7 +747,7 @@ Verificação do checkout local da `sprint-3` (base `5ad39cb` mais as alteraçõ
 
 ### 6.4 Verificação consolidada do PO — 25/11/2026
 
-O `.txt` do Weldo está em [`docs/sprint-3/entrega.txt`](https://github.com/Luisserra99/UnB_RU/blob/sprint-3/docs/sprint-3/entrega.txt), integrado pelo [PR #70](https://github.com/Luisserra99/UnB_RU/pull/70). Conferidos o repositório, a branch de entrega, os cinco nomes e as matrículas; o link da wiki segue à parte, como pede o enunciado. As integrações de Luis (piloto), Weldo ([#52](https://github.com/Luisserra99/UnB_RU/pull/52)), Daniel ([#68](https://github.com/Luisserra99/UnB_RU/pull/68)), Tarsila ([#69](https://github.com/Luisserra99/UnB_RU/pull/69) e [#73](https://github.com/Luisserra99/UnB_RU/pull/73)) e Leonardo ([#72](https://github.com/Luisserra99/UnB_RU/pull/72)) constam da `sprint-3` até `e6c17a4`.
+O `.txt` do Weldo está em [`docs/sprint-3/entrega.txt`](https://github.com/Luisserra99/UnB_RU/blob/sprint-3/docs/sprint-3/entrega.txt), integrado pelo [PR #70](https://github.com/Luisserra99/UnB_RU/pull/70) e corrigido pelo [PR #75](https://github.com/Luisserra99/UnB_RU/pull/75). Conferidos o repositório, a branch de entrega, os cinco nomes e as matrículas; o link da wiki segue à parte, como pede o enunciado. As integrações de Luis (piloto), Weldo ([#52](https://github.com/Luisserra99/UnB_RU/pull/52)), Daniel ([#68](https://github.com/Luisserra99/UnB_RU/pull/68)), Tarsila ([#69](https://github.com/Luisserra99/UnB_RU/pull/69) e [#73](https://github.com/Luisserra99/UnB_RU/pull/73)) e Leonardo ([#72](https://github.com/Luisserra99/UnB_RU/pull/72)) constam da `sprint-3` até `e6c17a4`.
 
 Validação local em macOS, Ruby 3.4.10, com as versões do `Gemfile.lock`. O único ajuste final em `app/` é o comentário da classe-base `ApplicationJob`, que completa a documentação das classes e não altera comportamento.
 
